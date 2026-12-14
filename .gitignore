@@ -1,0 +1,8 @@
+# Secrets: passwords, API keys, database login. NEVER push to GitHub
+.env
+
+# Python junk: made automatically when a .py file runs
+__pycache__/
+
+# Your personal VS Code settings: your team doesn't need them
+.vscode/
