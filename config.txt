@@ -1,1 +1,1 @@
-Theme color: blue
+Theme color: black
